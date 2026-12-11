@@ -67,3 +67,6 @@ Reprend pmpa D-055 (PR #18 et #19 de pmpa-crypto). Pied de page : ligne discrèt
 
 ## D-022 ✅ Version 1.0
 Page « À propos et limites » (`#a-propos`, lien en pied de page), dont la section « Auteur et soutien » (D-021). Hors ligne vérifié dans Chromium : service worker actif, rechargement sans réseau avec la dernière simulation, polices disponibles ; une période non chargée hors ligne affiche un message dédié plutôt qu'une erreur réseau. Accessibilité : lien d'évitement, région `aria-live` qui annonce la fin d'une simulation, focus déplacé sur le titre de la page À propos ; axe-core (WCAG 2.0/2.1 A et AA) sans violation sur tous les écrans et la fenêtre de soutien, en clair et en sombre, bureau et 375 px. La fenêtre de soutien ne laisse plus d'espace parasite après le lien (écart à reporter dans pmpa-crypto). Release `v1.0.0` créée par Arnaud.
+
+## D-023 ✅ QR code de don : l’adresse seule
+Constaté par Arnaud le 11 déc. 2026 dans tous les outils : le QR code Bitcoin (`bitcoin:bc1q…`, URI BIP21) est lu par son wallet BTC, puis refusé. Le QR contient désormais l’adresse seule, comme celui des réseaux EVM. Même correctif que commun-crypto v1.3.1 (commun D-012), source unique des adresses.
